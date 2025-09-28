@@ -1,0 +1,25 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "year": 2011,
+      "category": "History"
+    },
+    {
+      "id": 2,
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "year": 1988,
+      "category": "Science"
+    },
+    {
+      "title": "dvsdvd",
+      "author": "vsvdvsd",
+      "year": 2027,
+      "category": "Science",
+      "id": 3
+    }
+  ]
+}
